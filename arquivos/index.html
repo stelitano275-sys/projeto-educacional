@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotel Miragem</title>
+  <link rel="icon" type="image/x-icon" href="./img/hotel-icon.png">
+  <link rel="stylesheet" href="./css/main.css">
+  <link rel="stylesheet" href="./css/home.css">
+</head>
+
+<!-- Estrutura de nomenclatura - BEM: Block Element Modifier -->
+<body>
+
+  <!--Inicio da tag header-->
+  <header class="header">
+    <div class="header__inner container">
+
+      <a class="header__brand" href="#" aria-label="Hotel Miragem - Página inicial">
+        <img src="./img/hotel-logo.png" alt="Logotipo Hotel Miragem" class="header__logo">
+      </a>
+
+      <!-- Config para Mobile -->
+      <button class="header__menu-toggle" aria-controls="main-nav" aria-expanded="false" aria-label="Abrir menu">
+        <svg class="header__menu-icon" width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+          <path fill="currentColor" d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z" />
+        </svg>
+      </button>
+
+      <nav id="main-nav" class="nav" aria-label="Navegação principal" aria-hidden="true">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li class="nav__item"><a class="nav__link" href="#depoimentos">Depoimentos</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header><!--Fim da tag header-->
+
+  <main>
+    <!-- Inicio da seção HERO -->
+    <section class="hero" role="region" aria-label="Banner principal">
+      <div class="hero__bg" role="img" aria-label="Praia e coqueiros de Itacaré" ></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__content container">
+        <h1 class="hero__title">Conheça este paraíso chamado Itacaré</h1>
+        <p class="hero__subtitle">"Aconchego, Conforto, Simpatia e Alto Astral"</p>
+        <a class="btn btn--primary hero__cta" href="#sobre">Saiba Mais</a>
+      </div>
+    </section><!--Fim da seção HERO-->
+
+
+
+    <!-- Inicio da seção INTRO -->
+    <section id="sobre" class="intro container" aria-label="Conheça o Hotel Miragem">
+      <h2 class="intro__title">Conheça o Hotel Miragem!</h2>
+      <p class="intro__lead">Feche os olhos e imagine o paraíso. Um lugar no meio da Mata Atlântica e banhada pelo mar, onde você encontra paz, tranquilidade, conforto e comodidade.</p>
+      <hr class="intro__divider" aria-hidden="true">
+    </section><!--Fim da seção INTRO-->
+
+
+
+    <!-- Inicio da seção GALLERY -->
+    <section class="gallery container" aria-label="Galeria de fotos do hotel">
+      <div class="gallery__grid">
+        <figure class="gallery__item gallery__item--1">
+          <img src="./img/itarace-hotel-01.jpg" alt="Piscina do Hotel Miragem" loading="lazy">
+        </figure>
+        <figure class="gallery__item gallery__item--2">
+          <img src="./img/itarace-hotel-02.jpg" alt="Área externa iluminada do hotel" loading="lazy">
+        </figure>
+        <figure class="gallery__item gallery__item--3">
+          <img src="./img/itarace-hotel-03.jpg" alt="Restaurante do hotel com mesas de madeira" loading="lazy">
+        </figure>
+        <figure class="gallery__item gallery__item--4">
+          <img src="./img/itarace-hotel-04.jpg" alt="Quarto confortável com decoração" loading="lazy">
+        </figure>
+        <figure class="gallery__item gallery__item--5">
+          <img src="./img/itarace-hotel-05.jpg" alt="Coqueiros na praia" loading="lazy">
+        </figure>
+        <figure class="gallery__item gallery__item--6">
+          <img src="./img/itarace-hotel-06.jpg" alt="Vista da praia e ondas" loading="lazy">
+        </figure>
+      </div>
+    </section> <!-- Fim da seção GALLERY -->
+
+    <!-- Inicio da seção INFO / FEATURES -->
+    <section class="info container" aria-label="Informações do hotel">
+      <div class="info__lead">
+        <h3 class="info__title">O Único hotel pé na areia de Itacaré</h3>
+        <p class="info__text">Implantado em uma área completamente arborizada, o Hotel Miragem é o único hotel pé na areia de Itacaré. Aqui o mar será o seu companheiro e você terá as belezas da Natureza como guia.</p>
+        <hr class="info__divider" aria-hidden="true">
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <img class="feature__icon" src="./img/hotel-icon.png" alt="Ícone localização" aria-hidden="true">
+          <h4 class="feature__title">Localização</h4>
+          <p class="feature__text">Localizada no sul da Bahia, entre o mar e a Mata Atlântica, Itacaré tem refrescantes cachoeiras e praias belíssimas.</p>
+        </article>
+
+        <article class="feature">
+          <img class="feature__icon" src="./img/hotel-icon.png" alt="Ícone pacotes" aria-hidden="true">
+          <h4 class="feature__title">Pacotes e Ofertas</h4>
+          <p class="feature__text">Nossa estrutura conta com uma diversidade de espaços que proporcionam momentos inesquecíveis.</p>
+        </article>
+
+        <article class="feature">
+          <img class="feature__icon" src="./img/hotel-icon.png" alt="Ícone acomodações" aria-hidden="true">
+          <h4 class="feature__title">Acomodações</h4>
+          <p class="feature__text">O Hotel Miragem possui unidades aconchegantes, com TV a cabo, internet e varanda.</p>
+        </article>
+
+      </div>
+    </section> <!-- Fim da seção INFO / FEATURES -->
+
+
+
+    <!-- Inicio da seção NEWSLETTER -->
+    <section id="contato" class="newsletter container" aria-label="Assine nossa newsletter">
+      <h4 class="newsletter__title">Assine nossa Newsletter</h4>
+      <p class="newsletter__lead">Se mantenha atualizado com nossos serviços e a programação de nossos eventos culturais.</p>
+      <form class="newsletter__form" action="#" method="post" aria-label="Formulário de inscrição na newsletter">
+        <label for="email" class="sr-only">Digite o seu Email</label>
+        <input id="email" class="newsletter__input" type="email" name="email" placeholder="Digite o seu Email" required>
+        <button type="submit" class="btn btn--primary newsletter__btn">CADASTRAR</button>
+      </form>
+
+    </section>  <!-- Fim da seção NEWSLETTER -->
+  </main> <!--Fim da tag MAIN-->
+
+
+
+<!--Inicio do footer-->
+  <footer class="footer"> 
+    <div class="footer__inner container">
+      <p class="footer__copy">Copyright © Hotel Miragem 2023. Todos os direitos reservados.</p>
+
+      <div class="footer__social" aria-label="Redes sociais">
+        <a href="https://www.facebook.com/GrupoSerEducacional/?locale=pt_BR" class="footer__social-link" aria-label="Facebook"><img src="img/facebook.png"></a>
+        <a href="https://www.instagram.com/gruposereducacional/" class="footer__social-link" aria-label="Instagram"><img src="img/instagram (1).png"></a>
+        <a href="https://x.com/ser_educacional" class="footer__social-link" aria-label="Twitter"><img src="img/twitter.png"></a>
+      </div>
+      
+    </div>
+  </footer><!--Fim do footer-->
+
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
